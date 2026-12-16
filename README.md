@@ -1,6 +1,6 @@
 # 📚 Malloc/Calloc
 
-Author: Lore, Joe, Kellen  
+Authors: [Lore](https://github.com/Lore-Alora), [Joe](https://github.com/JoeHarp24), [Kellen](https://github.com/LordZed86)  
 Course: CS 301 - Foundations of Computer Science  
 Instructor: Allison Obourn  
 Malloc Project (C programming language)  
