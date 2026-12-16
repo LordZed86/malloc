@@ -1,0 +1,5 @@
+# Maps each teammate's different commit names/emails to one identity,
+# so git shortlog / git log show one entry per person.
+Alora BoatwrightMars <a.boatwright-mar1264@student.edmonds.edu>
+Joey Harper <joecharp24@gmail.com>
+Joey Harper <joecharp24@gmail.com> <118473348+JoeHarp24@users.noreply.github.com>
